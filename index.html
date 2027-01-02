@@ -388,7 +388,7 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
 <footer class="gutter">
   <div class="inner">
     <span>Tax Docu · 세무대리인용 홈택스 서류 출력 · 거래처 · 신고 관리</span>
-    <span>문의: 프로그램 아래 진행 기록의 [오류 보고] 옆 메일</span>
+    <span>문의: 프로그램 오른쪽 위 ⚙ → [오류 보내기] · [개선 제안] (<a href="#report">보내는 방법</a>)</span>
   </div>
 </footer>
 
@@ -445,7 +445,7 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
     <li><b>왼쪽 위</b> · 신고 기간(연도 · 기 · 예정/확정)과 출력 방식(프린터 · PDF · 모두)</li>
     <li><b>왼쪽</b> · 거래처 목록입니다. 검색 · 정렬 · <span class="k">+</span> 추가, 칩(모두 · 남음 · 마감 · 예정고지), 줄마다 체크와 상태가 있습니다.</li>
     <li><b>오른쪽</b> · 고른 거래처의 서류 타일과 <span class="k">이 거래처 출력</span></li>
-    <li><b>아래</b> · 진행 기록과 <span class="k">오류 보고</span></li>
+    <li><b>아래</b> · 진행 기록과 <span class="k">오류 보내기</span> · <span class="k">개선 제안</span> (<a href="#report">보내는 방법</a>)</li>
   </ul>
   <p class="sub">화면 색은 설정 › 화면 · 창 에서 4가지 중 고를 수 있습니다.</p>
 </section>
@@ -671,13 +671,32 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
   <p>신고 마감이 지나면 홈택스가 일부 메뉴(예) 합계표 신고용)를 내립니다. 다음 신고기간에 다시 열립니다.</p>
 </section>
 
-<section data-id="report" data-group="도움" data-title="오류 보고 · 문의">
+<section data-id="report" data-group="도움" data-title="오류 보내기 · 개선 제안 · 문의">
+  <p>문제가 생기면 <span class="k">오류 보내기</span>, 바라는 점이 있으면 <span class="k">개선 제안</span>을 누르세요. 프로그램 안에서 개발자에게 바로 갑니다. 파일을 만들거나 메일을 쓸 필요가 없습니다.</p>
+  <h2>단추는 어디에 있나요</h2>
+  <p>어느 화면에서든 오른쪽 위 <span class="k">⚙</span>를 누르면 두 단추가 있습니다. <b>출력</b> 화면에서는 아래 진행 기록 칸에도 있습니다.</p>
+  <div class="fig shot" style="max-width:560px"><a class="light" href="images/report-menu-light.png" target="_blank" rel="noopener"><img src="images/report-menu-light.png" alt="오른쪽 위 톱니바퀴를 눌러 메뉴를 연 모습 — 오류 보내기와 개선 제안" width="1240" height="848" loading="lazy"></a><a class="dark" href="images/report-menu-dark.png" target="_blank" rel="noopener"><img src="images/report-menu-dark.png" alt="오른쪽 위 톱니바퀴를 눌러 메뉴를 연 모습 — 오류 보내기와 개선 제안 (어두운 색)" width="1240" height="848" loading="lazy"></a></div>
+  <p class="note"><b>민원서류</b> 창에서 생긴 문제는 그 창 위쪽의 <span class="k">오류 보내기</span>를 눌러 주세요. 민원서류 창의 사진이 같이 갑니다.</p>
+  <h2>오류 보내기</h2>
   <ol>
-    <li>문제가 생긴 직후 아래 진행 기록의 <span class="k">오류 보고</span>를 누릅니다.</li>
-    <li>바탕화면에 <b>zip 파일</b>이 생깁니다. 로그 속 거래처 이름 · 번호는 "거래처 N"으로 가려집니다.</li>
-    <li>[오류 보고] 옆 문의 메일로 그 zip 과 어떤 상황이었는지 보내 주세요.</li>
+    <li>문제가 보이는 화면 그대로, 바로 <span class="k">오류 보내기</span>를 누릅니다. 그때의 화면 사진이 같이 갑니다.</li>
+    <li>무엇을 하다가 어떻게 됐는지 한 줄 적습니다. 예) 3번 거래처 부가세 신고서 출력하다가 멈춤</li>
+    <li><span class="k">보내기</span>를 누르고 "보냈습니다"가 나오면 끝입니다. "못 보냈습니다"가 나오면 인터넷 연결을 확인하고 다시 누르세요.</li>
   </ol>
-  <p class="note">zip 안의 실패 화면 사진은 가려지지 않습니다. 보내기 전에 열어 보고 괜찮을 때만 보내세요.</p>
+  <div class="fig shot" style="max-width:440px"><a class="light" href="images/report-send-light.png" target="_blank" rel="noopener"><img src="images/report-send-light.png" alt="오류 보내기 창 — 한 줄 적는 칸과 보내기 단추" width="880" height="516" loading="lazy"></a><a class="dark" href="images/report-send-dark.png" target="_blank" rel="noopener"><img src="images/report-send-dark.png" alt="오류 보내기 창 — 한 줄 적는 칸과 보내기 단추 (어두운 색)" width="880" height="516" loading="lazy"></a></div>
+  <p class="note"><b>같이 가는 것</b>: 프로그램 화면 사진, 오늘 · 어제 기록, 출력에 실패한 홈택스 화면 사진입니다. 어느 거래처에서 생긴 문제인지 알 수 있게 거래처 이름과 금액은 그대로 갑니다. 기록 글에서는 주민(법인)등록번호 뒷자리와 카드번호를 가리지만, <b>사진은 보이는 그대로</b> 갑니다. 비밀번호는 보내지 않습니다.</p>
+  <h2>개선 제안</h2>
+  <ol>
+    <li><span class="k">개선 제안</span>을 누르고 더 있으면 좋을 기능이나 불편한 점을 적습니다.</li>
+    <li>어느 화면 이야기인지 보여 주고 싶으면 <b>지금 프로그램 화면 사진도 같이 보내기</b>를 체크합니다. 체크하지 않으면 글만 갑니다.</li>
+    <li><span class="k">보내기</span>를 누르면 "보냈습니다"와 접수 번호가 나옵니다.</li>
+  </ol>
+  <div class="fig shot" style="max-width:440px"><a class="light" href="images/improve-send-light.png" target="_blank" rel="noopener"><img src="images/improve-send-light.png" alt="개선 제안 창 — 글 적는 칸과 화면 사진 같이 보내기 체크" width="880" height="852" loading="lazy"></a><a class="dark" href="images/improve-send-dark.png" target="_blank" rel="noopener"><img src="images/improve-send-dark.png" alt="개선 제안 창 — 글 적는 칸과 화면 사진 같이 보내기 체크 (어두운 색)" width="880" height="852" loading="lazy"></a></div>
+  <p class="shot-cap" style="text-align:left">그림을 누르면 크게 보입니다. 그림 속 거래처는 모두 예시입니다.</p>
+  <h2>보낸 뒤에는</h2>
+  <p>고쳤는지, 반영하기로 했는지가 정해지면 <b>보내 주신 의견의 결과</b> 창이 저절로 뜹니다. 프로그램을 켤 때나 쓰는 동안 나오고, 같은 Tax Docu 아이디로 로그인하면 다른 PC에서도 볼 수 있습니다.</p>
+  <h2>그 밖의 문의</h2>
+  <p>사용 방법이나 승인처럼 답을 주고받을 일은 <b>출력</b> 화면 아래 진행 기록 칸의 <span class="k">문의하기</span>를 누르세요. 관리자와 1:1로 대화하는 창이 열립니다. 아직 승인을 기다리는 중이면 승인 대기 화면에 적힌 문의 메일로 보내 주세요.</p>
 </section>
 </template>
 
