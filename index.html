@@ -436,7 +436,7 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
   <p>위쪽 맨 왼쪽의 <span class="k">일정 | 관리 | 출력</span>으로 화면을 바꿉니다. 프로그램을 켜면 늘 <b>일정</b>부터 나옵니다.</p>
   <ul>
     <li><b>일정</b> · 신고기한과 내 일정을 달력으로 봅니다. <a href="#schedule">일정 · 내 일정</a></li>
-    <li><b>관리</b> · 거래처 정보, 신고 진행(신고관리), 연말정산, 소득세 검토표를 다룹니다. <a href="#manage">거래처 관리</a> · <a href="#filing">신고관리</a></li>
+    <li><b>관리</b> · 거래처 정보, 신고 진행(신고관리), 연말정산, 소득세 검토표를 다룹니다. <a href="#manage-menu">관리 화면 바꾸기</a></li>
     <li><b>출력</b> · 홈택스 서류를 뽑는 화면입니다. 위 그림이 출력 화면입니다.</li>
   </ul>
   <h2>출력 화면</h2>
@@ -448,6 +448,31 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
     <li><b>아래</b> · 진행 기록과 <span class="k">오류 보고</span></li>
   </ul>
   <p class="sub">화면 색은 설정 › 화면 · 창 에서 4가지 중 고를 수 있습니다.</p>
+</section>
+
+<section data-id="manage-menu" data-group="시작" data-title="관리 화면 바꾸기 · 즐겨찾기">
+  <div class="fig shot"><a class="light" href="images/manage-menu-light.png" target="_blank" rel="noopener"><img src="images/manage-menu-light.png" alt="관리 화면 위쪽 — 신고관리 단추를 눌러 화면 목록을 연 모습과 오른쪽 즐겨찾기" width="2200" height="580" loading="lazy"></a><a class="dark" href="images/manage-menu-dark.png" target="_blank" rel="noopener"><img src="images/manage-menu-dark.png" alt="관리 화면 위쪽 — 신고관리 단추를 눌러 화면 목록을 연 모습과 오른쪽 즐겨찾기 (어두운 색)" width="2200" height="580" loading="lazy"></a></div>
+  <p class="shot-cap">그림을 누르면 크게 보입니다. 그림 속 거래처는 모두 예시입니다.</p>
+  <p>위쪽 <span class="k">관리</span>를 누르면 <span class="k">도구 ▾</span> 오른쪽에 지금 보는 화면 이름이 적힌 단추가 나옵니다. 예) <span class="k">거래처 ▾</span></p>
+  <ol>
+    <li>그 단추를 누르면 화면 목록이 열립니다.</li>
+    <li>보고 싶은 화면을 누르면 바뀌고, 단추 이름도 그 화면 이름으로 바뀝니다.</li>
+  </ol>
+  <ul>
+    <li><b>거래처</b> · 거래처마다 정보, 특이사항, 체크리스트, 문구를 적어 둡니다. <a href="#manage">거래처 관리</a></li>
+    <li><b>신고관리</b> · 신고가 어디까지 됐는지 세목별 표로 봅니다. <a href="#filing">신고관리</a></li>
+    <li><b>연말정산</b> · 근로자가 있는 거래처의 연말정산 진행과 근로자 표를 봅니다.</li>
+    <li><b>소득세 검토표</b> · 종합소득세를 미리 계산해 봅니다. 관리자가 승인한 사람에게만 보입니다.</li>
+  </ul>
+  <h2>자주 쓰는 화면은 즐겨찾기로</h2>
+  <p>즐겨찾기에 넣으면 화면 이름 단추 오른쪽에 바로가기가 생겨 한 번에 갈 수 있습니다. <b>일정</b> 화면에서도 보입니다.</p>
+  <ul>
+    <li><b>화면 넣기</b> · 화면 목록에서 이름 오른쪽 ☆ 를 누릅니다.</li>
+    <li><b>신고관리의 세목 넣기</b> · 신고관리에서 세목을 누르면 이름 옆에 ☆ 가 나옵니다. 예) 원천세 ☆ 를 누르면 <span class="k">원천세</span> 바로가기가 생깁니다.</li>
+    <li><b>빼기</b> · ★ 를 다시 누릅니다.</li>
+    <li><b>순서 바꾸기</b> · 바로가기를 잠깐 누른 채 옆으로 끕니다.</li>
+  </ul>
+  <p class="note">즐겨찾기는 4개까지 넣을 수 있고, PC마다 따로 저장됩니다.</p>
 </section>
 
 <section data-id="schedule" data-group="일정" data-title="일정 · 내 일정">
@@ -526,12 +551,14 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
 </section>
 
 <section data-id="manage" data-group="거래처" data-title="거래처 관리 · 폐업">
-  <p>위쪽 <span class="k">관리</span> → <span class="k">거래처</span>를 누르면 거래처 관리 화면입니다. 왼쪽 목록에서 거래처를 고르면 오른쪽에 그 거래처 카드가 열립니다.</p>
+  <div class="fig shot"><a class="light" href="images/manage-client-light.png" target="_blank" rel="noopener"><img src="images/manage-client-light.png" alt="거래처 관리 화면 — 왼쪽 거래처 목록, 오른쪽 거래처 카드" width="2200" height="1520" loading="lazy"></a><a class="dark" href="images/manage-client-dark.png" target="_blank" rel="noopener"><img src="images/manage-client-dark.png" alt="거래처 관리 화면 — 왼쪽 거래처 목록, 오른쪽 거래처 카드 (어두운 색)" width="2200" height="1520" loading="lazy"></a></div>
+  <p class="shot-cap">그림을 누르면 크게 보입니다. 그림 속 거래처는 모두 예시입니다.</p>
+  <p>위쪽 <span class="k">관리</span>를 누르고, <span class="k">도구 ▾</span> 오른쪽 단추에서 <b>거래처</b>를 선택합니다(<a href="#manage-menu">관리 화면 바꾸기</a>). 왼쪽 목록에서 거래처를 고르면 오른쪽에 그 거래처 카드가 열립니다.</p>
   <ul>
     <li><b>정보</b> · 상호 · 사업자번호, 대표자 · 연락처 · 기장료 · 기장/신고 · 과세유형 · 개업일 · 폐업일 · 담당 직원 등을 칸에 바로 적습니다. 고친 것이 있을 때만 아래에 <span class="k">취소</span> <span class="k">저장</span>이 나옵니다.</li>
-    <li><b>특이사항 · 체크리스트 · 문구</b> · 거래처마다 기억할 일, 할 일 목록, 자주 보내는 안내 문구를 적어 둡니다. 해결 안 된 특이사항은 일정 화면 할 일에도 나옵니다.</li>
+    <li><b>특이사항 · 체크리스트 · 문구</b> · 카드 위쪽 이름을 눌러 바꿉니다. 거래처마다 기억할 일, 할 일 목록, 자주 보내는 안내 문구를 적어 둡니다. 해결 안 된 특이사항은 목록에 빨간 숫자로 보이고, 일정 화면 할 일에도 나옵니다.</li>
     <li>목록 위 칩(<span class="k">계속</span> · 법인 · 개인 · 기장 · 신고 · <span class="k">폐업</span>)으로 나눠 봅니다.</li>
-    <li>모든 거래처에 같은 칸을 더 만들 수도 있습니다. 예) 홈택스 수임일, 담당 세무사</li>
+    <li>카드 맨 아래 <span class="k">+ 직접 입력 추가 · 칸 수정</span>으로 모든 거래처에 같은 칸을 더 만들 수 있습니다. 예) 홈택스 수임일, 담당 세무사</li>
     <li>⠿ 끌어다 놓아 순서를 바꿉니다. 순서는 출력 화면과 같습니다.</li>
   </ul>
   <h2>폐업 거래처</h2>
@@ -548,30 +575,33 @@ footer .inner{display:flex;flex-wrap:wrap;gap:6px 22px}
 </section>
 
 <section data-id="filing" data-group="신고" data-title="신고관리">
-  <p>위쪽 <span class="k">관리</span> → <span class="k">신고관리</span>를 누르면 거래처마다 신고가 어디까지 됐는지 표로 봅니다.</p>
+  <div class="fig shot"><a class="light" href="images/filing-light.png" target="_blank" rel="noopener"><img src="images/filing-light.png" alt="신고관리 화면 — 위쪽 세목, 거래처마다 끝낸 단계 · 접수번호 · 납부세액" width="2200" height="1520" loading="lazy"></a><a class="dark" href="images/filing-dark.png" target="_blank" rel="noopener"><img src="images/filing-dark.png" alt="신고관리 화면 — 위쪽 세목, 거래처마다 끝낸 단계 · 접수번호 · 납부세액 (어두운 색)" width="2200" height="1520" loading="lazy"></a></div>
+  <p class="shot-cap">그림을 누르면 크게 보입니다. 그림 속 거래처는 모두 예시입니다.</p>
+  <p>거래처마다 신고가 어디까지 됐는지 표로 봅니다. 위쪽 <span class="k">관리</span>를 누르고, <span class="k">도구 ▾</span> 오른쪽 단추에서 <b>신고관리</b>를 선택합니다(<a href="#manage-menu">관리 화면 바꾸기</a>).</p>
   <ul>
-    <li><b>탭</b> · 부가가치세 · 원천세 · 간이지급명세서 · 지급명세서(정기분) · 종합소득세 · 법인세 · 사업장현황신고(면세 개인)</li>
-    <li><b>단계</b> · 줄마다 자료요청 → 자료받음 → 마감 → 전자신고 → 납부서 처럼 끝낸 단계를 체크합니다. 다 끝나지 않은 거래처가 <b>남은 곳</b>입니다.</li>
+    <li><b>세목</b> · 부가가치세 · 원천세 · 간이지급명세서 · 지급명세서(정기분) · 종합소득세 · 법인세 · 사업장현황신고(면세 개인). 이름 옆 숫자는 아직 남은 거래처 수입니다.</li>
+    <li><b>기간</b> · 세목 아래 왼쪽 칸에서 선택합니다. 예) 2026년 2기 확정</li>
+    <li><b>단계</b> · 줄마다 자료요청 → 자료받음 → 전자다운 → 마감 → 전자신고 → 납부서처럼 끝낸 단계의 동그라미를 누릅니다. 단계는 세목마다 조금씩 다릅니다. <span class="k">남음</span>을 누르면 아직 남은 거래처만 보입니다.</li>
     <li><b>상태 칸</b> · 예) 대상 아님 · 납부없음 · 환급 · 예정고지. 뜻마다 색이 다릅니다.</li>
-    <li>오른쪽 위 카드에 그 탭의 기한이 D-n 으로 보입니다.</li>
+    <li>오른쪽 위 카드에 그 세목의 기한이 며칠 남았는지 보입니다. 예) D-23</li>
   </ul>
   <h2>홈택스에서 불러오기 · 접수증 · 납부서</h2>
   <ol>
     <li><span class="k">신고내역 불러오기</span>(지급명세서는 <span class="k">제출내역 불러오기</span>)를 누르면 홈택스에서 접수번호 · 납부세액을 읽어 와 칸을 채웁니다. 이번 기간 신고만 가져옵니다.</li>
-    <li><span class="k">접수증</span> · <span class="k">납부서</span>를 누르면 거래처를 고르는 창이 뜹니다. 줄마다 인쇄 / PDF 를 바꿀 수 있습니다.</li>
+    <li><span class="k">국세 출력</span>을 누르면 거래처와 서류를 선택하는 창이 뜹니다. 거래처마다 <b>접수증</b> · <b>납부서</b>를 체크하고, 프린터로 뽑을지 PDF 로 저장할지 바꿀 수 있습니다. 창 아래 출력 단추를 누르면 한 번에 나옵니다.</li>
     <li>지급명세서는 제출한 <b>명세서</b>, 사업장현황신고는 <b>신고서</b>도 같은 창에서 뽑습니다. 근로소득은 홈택스에서 보여 주지 않아 접수증만 나옵니다. 체크를 끄고 출력한 거래처는 다음 신고 때도 꺼져 있습니다.</li>
-    <li>원천세 · 종합소득세 · 법인세는 <span class="k">지방소득세</span>로 위택스 신고서 · 납부서도 뽑습니다(설정의 공동인증서로 저절로 로그인).</li>
+    <li>원천세 · 종합소득세 · 법인세는 <span class="k">지방소득세 출력</span>으로 위택스 신고서 · 납부서도 뽑습니다(설정의 공동인증서로 저절로 로그인).</li>
   </ol>
   <h2>원천세 신고서로 소득 종류 표시</h2>
   <ol>
-    <li><b>간이지급명세서</b>나 <b>지급명세서(정기분)</b> 탭에서 <span class="k">원천세 신고서로 표시</span>를 누릅니다. 홈택스에 낸 원천세 신고서를 읽어 지급액이 있는 소득을 <b>해당</b>으로 표시합니다. 직접 선택한 칸은 바꾸지 않습니다.</li>
+    <li><b>간이지급명세서</b>나 <b>지급명세서(정기분)</b>에서 <span class="k">원천세 신고서로 표시</span>를 누릅니다. 홈택스에 낸 원천세 신고서를 읽어 지급액이 있는 소득을 <b>해당</b>으로 표시합니다. 직접 선택한 칸은 바꾸지 않습니다.</li>
     <li>신고서를 보고 표시한 칸에는 파란 점이 붙습니다. 마우스를 올리면 어느 달 신고서인지와 인원, 금액이 보입니다.</li>
     <li>표 위에 <b>확인할 곳 N건</b>이 나오면 <span class="k">보기</span>를 눌러 한 곳씩 정리합니다. 예) 전월에는 있었는데 이번 신고서에는 없는 소득 → <span class="k">그대로 두기</span> 또는 <span class="k">지우기</span></li>
     <li>정기분의 <b>간이</b>는 간이지급명세서를 매월 내서 따로 낼 필요가 없는 소득입니다.</li>
-    <li><b>원천세</b> 탭에는 읽어 둔 신고서의 소득이 <b>신고된 소득</b> 칸에 나옵니다.</li>
+    <li><b>원천세</b> 표에는 읽어 둔 신고서의 소득이 <b>신고된 소득</b> 칸에 나옵니다.</li>
   </ol>
   <p class="note">정기분은 1년 치 신고서를 읽어서 처음에는 오래 걸립니다. <span class="k">멈추기</span>를 눌러도 읽은 것은 남고, 다시 누르면 이어서 읽습니다. 읽는 동안 다른 홈택스 출력은 할 수 없습니다.</p>
-  <p class="note">줄을 오른쪽 클릭하면 납부 안내 문구(납부세액 · 납부기한이 들어간 글)를 복사할 수 있습니다. 문자 · 메일에 붙여 넣어 보내면 됩니다.</p>
+  <p class="note">상호를 오른쪽 클릭하면 납부 안내 문구(납부세액 · 납부기한이 들어간 글)를 복사할 수 있습니다. 문자 · 메일에 붙여 넣어 보내면 됩니다.</p>
 </section>
 
 <section data-id="print" data-group="출력" data-title="기간 · 서류 고르고 출력">
